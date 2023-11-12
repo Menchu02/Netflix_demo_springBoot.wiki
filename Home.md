@@ -28,6 +28,21 @@ Netflix Demo es un proyecto fullstack que combina Spring Boot y React para crear
 
 Cada uno de estos componentes cumple un papel crucial en el diseño de una aplicación Spring Boot y contribuye a la creación de un sistema bien organizado y escalable.
 
-![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/d8951b79-0b5a-4b7a-9588-877cd05d6b5d)
+
+# Postman
+## getAllMovies
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/71de9157-2e5d-43ba-b3dd-4a229514debf)
+## getMovieById
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/65583649-d81d-4c98-af00-1f7a0367e09b)
+## deleteMovieById
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/c36f7540-77ac-4f3f-b4ec-5d8ae4214082)
+## createMovie
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/955e2d08-4221-4bb7-abb8-73366470de86)
+## upDateMovie
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/82cbd7ca-d4bc-4b6a-b3bf-6661c2a8efae)
+## createMovies
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/11d71d07-9e5b-4873-8824-ee90d1a4c635)
+
+
 
 
