@@ -35,8 +35,11 @@ H2 Console es una interfaz web proporcionada por la base de datos H2 Database. H
 Cuando estás desarrollando una aplicación que utiliza H2 Database, puedes acceder a la consola H2 para realizar diversas tareas, como:
 
 -Exploración de la base de datos: Puedes ver las tablas, índices y otros objetos de la base de datos.
+
 -Ejecución de consultas SQL: Puedes ejecutar consultas SQL directamente desde la consola para realizar operaciones en la base de datos.
+
 -Modificación de datos: Puedes insertar, actualizar o eliminar registros directamente desde la consola.
+
 -Configuración de la base de datos: Puedes ajustar la configuración de la base de datos y ver estadísticas y otra información relevante.
 
 ![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/0e1dad25-260b-4837-b610-97b263ced140)
