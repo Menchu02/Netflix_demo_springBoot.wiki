@@ -44,6 +44,12 @@ Cuando estás desarrollando una aplicación que utiliza H2 Database, puedes acce
 
 ![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/0e1dad25-260b-4837-b610-97b263ced140)
 
+## application.properties
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/b0ab6fb9-d8d4-4e39-a5b5-e502f1ba07ac)
+
+## pomp.xml
+![imagen](https://github.com/Menchu02/Netflix_demo_springBoot/assets/94396032/c58e0bd1-94a3-4946-ad3e-bd7cb40889d7)
+
 
 
 # Postman
